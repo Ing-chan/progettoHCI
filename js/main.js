@@ -377,17 +377,6 @@
     }, { passive: true });
     window.addEventListener('resize', update);
   }
-  /* ---------- Personas: una alla volta a fuoco ---------- */
-  const people = [...document.querySelectorAll('.person')];
-  people.forEach(p => {
-    p.querySelector('.person__toggle').addEventListener('click', () => {
-      people.forEach(o => {
-        const open = o === p;
-        o.classList.toggle('is-open', open);
-        o.querySelector('.person__toggle').setAttribute('aria-expanded', open);
-      });
-    });
-  });
 
   /* ---------- Citazioni: si mettono a fuoco al centro dello schermo ---------- */
   const quotes = [...document.querySelectorAll('.quote blockquote p')];
