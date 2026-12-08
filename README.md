@@ -13,7 +13,7 @@ L'app è organizzata in quattro aree:
 
 ## 2. Come accedere al prototipo
 
-**Link al prototipo Figma:** [INSERIRE LINK AL PROTOTIPO]
+**Link al prototipo Figma:** [https://www.figma.com/design/8mL7eEVe9fvsyogPsS2mOR/SafeStep-%E2%80%93-Prototipo--Tether-Space---Copy-?node-id=0-1&t=7PQL6WuY6b0jNwhF-1]
 
 Aprire il prototipo e partire dalla Home. Per spostarsi tra le aree si può utilizzare la barra di navigazione in basso; nelle schermate interne è presente una freccia per tornare indietro. Il pulsante rosso «aiuto» permette di raggiungere l'area di supporto anche durante gli altri task.
 
