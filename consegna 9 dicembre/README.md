@@ -22,8 +22,8 @@ Quando si accede a Chiedi aiuto viene mostrato un messaggio iniziale rassicurant
 **Demo di Passo:** nel prototipo Figma è presente una chat di esempio statica. Per interagire realmente con l'agente conversazionale, cliccare sull'apposito pulsante nella schermata di Passo, che apre la demo esterna. Nell'app finale l'agente sarebbe integrato direttamente nell'applicazione.
 
 Per informazioni più dettagliate in merito al progetto e all'utilizzo del prototipo vi rimandiamo alla documentazione euristica e alla documentazione dell'app:
-- [Scarica Documento Valutazione Euristica (PDF)](Documento_valutazione_euristi....pdf?raw=true)
-- [Scarica Documentazione Prototipo SafeStep (PDF)](documentazione_prototipo_Saf....pdf?raw=true)
+- [Scarica Documento Valutazione Euristica (PDF)](Documento_valutazione_euristica.pdf?raw=true)
+- [Scarica Documentazione Prototipo SafeStep (PDF)](documentazione_prototipo_SafeStep.pdf?raw=true)
 
 
 ## 3. Task sviluppati
